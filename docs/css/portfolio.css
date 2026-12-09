@@ -64,7 +64,8 @@ a {
 }
 
 .navbar a:hover,
-.navbar a.current {
+.navbar a.current,
+.navbar .dropbtn.current {
   text-decoration: underline;
   text-underline-offset: 0.3em;
 }
