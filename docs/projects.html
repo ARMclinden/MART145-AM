@@ -8,11 +8,20 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html">YOUR NAME</a>
+    <a class="brand" href="index.html">Andrew McLinden</a>
     <nav>
-      <ul class="nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html" class="current">Projects</a></li>
+      <ul class="navbar">
+        <li><a href="index.html" class="current">Home</a></li>
+        <li><div class="dropdown">
+          <button class="dropbtn">Projects ▼</button>
+          <div class="dropdown-content" id="myDropdown">
+            <a href="projects.html">All Projects</a>
+            <a href="five-page-site/index.html">5-Page Website</a>
+            <a href="bootstrap-site/index.html">Bootstrap Website</a>
+            <a href="imagery/index.html">Imagery Examples</a>
+            <a href="something-new/index.html">Something New</a>
+          </div>
+        </div></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
@@ -59,24 +68,6 @@
       <h3>What I learned</h3>
       <p>TODO</p>
     </article>
-
-    <!-- ===== 2d. Something new ===== -->
-    <article class="project project-new">
-      <p class="badge">New</p>
-      <h2>Something New: TODO (e.g. jQuery slideshow / dropdown navigation)</h2>
-      <p><a class="button" href="something-new/index.html">View project</a></p>
-      <h3>What is new</h3>
-      <!-- The assignment says to clearly state WHAT is new in your portfolio -->
-      <p>TODO: Name the feature you hadn't used before and where it appears.</p>
-      <h3>How I built it</h3>
-      <p>TODO: Tutorial or source you followed, and what you changed.</p>
-      <h3>What I learned</h3>
-      <p>TODO</p>
-    </article>
   </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 YOUR NAME &middot; MART 145 Web Design</p>
-  </footer>
 </body>
 </html>
