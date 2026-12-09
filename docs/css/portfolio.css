@@ -58,9 +58,11 @@ a {
   list-style: none;
 }
 
-.navbar a {
+.navbar a{
   color: #ffffff;
   text-decoration: none;
+  padding: 14px 16px;
+  display: inline-block;
 }
 
 .navbar a:hover,
