@@ -1,0 +1,169 @@
+/* =========================================================
+   Portfolio stylesheet
+   REQUIREMENT 4e: all portfolio CSS lives here. No inline styles.
+   Change the variables below to restyle the whole portfolio.
+   ========================================================= */
+
+:root {
+  --color-bg: #f7f5f0;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-muted: #5c5c5c;
+  --color-accent: #2f6f5e;     /* TODO: pick your accent color */
+  --color-accent-dark: #1f4d41;
+  --max-width: 60rem;
+  --radius: 8px;
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-heading: "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .brand, .nav a, .button {
+  font-family: var(--font-heading);
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* ---------- Header + navigation ---------- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: var(--color-accent-dark);
+}
+
+.brand {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a.current {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+/* ---------- Main layout ---------- */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.hero {
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--color-accent-dark);
+}
+
+/* ---------- Home page cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* ---------- Projects page ---------- */
+.project {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.project h2 {
+  margin-top: 0;
+}
+
+.project h3 {
+  margin-bottom: 0.25rem;
+  color: var(--color-muted);
+  font-size: 1rem;
+}
+
+.project-new {
+  border-left: 6px solid var(--color-accent);
+}
+
+.badge {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
