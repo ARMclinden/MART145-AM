@@ -1,0 +1,36 @@
+:root {
+  --color-bg: #f7f5f0;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-muted: #5c5c5c;
+  --color-accent: #2f6f5e;
+  --color-accent-dark: #1f4d41;
+}
+
+.navbar {
+    margin-bottom: 0;
+    border-radius: 0;
+    background-color: var(--color-accent-dark);
+}
+
+.row.content {height: 450px}
+
+.sidenav {
+    padding-top: 20px;
+    background-color: var(--color-surface);
+    height: 100%;
+}
+
+footer {
+    background-color: var(--color-muted);
+    color: white;
+    padding: 15px;
+}
+
+@media screen and (max-width: 767px) {
+    .sidenav {
+    height: auto;
+    padding: 15px;
+    }
+    .row.content {height:auto;} 
+}
