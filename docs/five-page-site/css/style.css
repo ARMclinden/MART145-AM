@@ -18,8 +18,15 @@ img {
   margin: 1rem 0;
 }
 
+.navbar {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .navbar a{
-  color: #ffffff;
+  color: #000000;
   text-decoration: none;
   padding: 14px 16px;
   display: inline-block;
