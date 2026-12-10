@@ -3,71 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Andrew McLinden | Web Design Portfolio</title>
+  <title>Andrew McLinden | MART 145</title>
   <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html">Andrew McLinden</a>
-    <nav>
-      <ul class="navbar">
-        <li><div><a href="index.html" class="current">Home</a></div></li>
-        <li><div class="dropdown">
-          <button class="dropbtn">Projects ▼</button>
-          <div class="dropdown-content" id="myDropdown">
-            <a href="projects.html">All Projects</a>
-            <a href="five-page-site/index.html">5-Page Website</a>
-            <a href="bootstrap-site/index.html">Bootstrap Website</a>
-            <a href="imagery/index.html">Imagery Examples</a>
-            <a href="something-new/index.html">Something New</a>
-          </div>
-        </div></li>
-        <li><div><a href="about.html">About</a></div></li>
-      </ul>
-    </nav>
-  </header>
+<h1>Andrew McLinden: MART 145 Final Project</h1>
+    <article class="project">
+      <h2>5-Page Website: Fly Fishing</h2>
+      <p><a class="button" href="five-page-site/index.html">View project</a></p>
+      <h3>Description</h3>
+      <p>Initial project for a simple web page including 5 pages and some images. Later improved with a navigation bar</p>
+    </article>
 
-  <main>
-    <section class="hero">
-      <h1>Welcome to my web design portfolio</h1>
-      <p>My name is Andrew McLinden, I am a junior at Montana Technical University pursuing a degree in Software Engineering. This site serves as a portfolio of my projects made within the course MART 145.</p>
-    </section>
+    <!-- ===== 2b. Bootstrap website ===== -->
+    <article class="project">
+      <h2>Bootstrap Website: TODO title</h2>
+      <p><a class="button" href="bootstrap-site/index.html">View project</a></p>
+      <h3>Description</h3>
+      <p>Simple Site that made use of Bootstrap framework</p>
+    </article>
 
-    <section>
-      <h2>Featured work</h2>
-      <ul class="card-grid">
-        <li class="card">
-          <h3><a href="five-page-site/index.html">5-Page Website</a></h3>
-          <p>TODO: One-line teaser.</p>
-        </li>
-        <li class="card">
-          <h3><a href="bootstrap-site/index.html">Bootstrap Website</a></h3>
-          <p>TODO: One-line teaser.</p>
-        </li>
-        <li class="card">
-          <h3><a href="imagery/index.html">Imagery Examples</a></h3>
-          <p>TODO: One-line teaser.</p>
-        </li>
-        <li class="card">
-          <h3><a href="something-new/index.html">Something New</a></h3>
-          <p>TODO: One-line teaser.</p>
-        </li>
-      </ul>
-    </section>
-  </main>
-  <script>
-    function myFunction() {
-      document.getElementById("myDropdown").classList.toggle("show");
-    }
-
-  window.onclick = function(e) {
-  if (!e.target.matches('.dropbtn')) {
-  var myDropdown = document.getElementById("myDropdown");
-    if (myDropdown.classList.contains('show')) {
-      myDropdown.classList.remove('show');
-    }
-  }
-}
-  </script>
+    <!-- ===== 2c. Imagery examples ===== -->
+    <article class="project">
+      <h2>Portfolio</h2>
+      <p><a class="button" href="Portfolio/index.html">View project</a></p>
+      <h3>Description</h3>
+      <p>Final project to build a portfolio containing previous projects</p>
+    </article>
 </body>
 </html>

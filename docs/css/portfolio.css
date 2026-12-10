@@ -70,6 +70,7 @@ a {
 .navbar .dropbtn.current {
   text-decoration: underline;
   text-underline-offset: 0.3em;
+  line-height: 1.14;
 }
 
 .dropdown {
